@@ -1,0 +1,98 @@
+/* style.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header{
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 40 px;
+}
+
+header h1{
+    font-size: 40px;
+}
+
+header p{
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* Navigation */
+nav{
+    background-color: #005fa3;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* Sections */
+.section{
+    padding: 40px;
+}
+
+.section h2{
+    margin-bottom: 20px;
+    color: #0077cc;
+}
+
+/* Skills Cards */
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    background-color: white;
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px gray;
+    font-weight: bold;
+}
+
+/* Projects */
+.project-box{
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 5px solid #0077cc;
+    border-radius: 8px;
+}
+
+/* Contact */
+#contact p{
+    margin-top: 10px;
+}
+
+/* Footer */
+footer{
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
